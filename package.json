@@ -49,7 +49,7 @@
 	"dependencies": {
 		"phaeton-cryptography": "git+https://git@github.com/hotam-singh/phaeton-cryptography.git",
 		"lodash.shuffle": "4.2.0",
-		"semver": "5.6.0",
+		"semver": "5.7.2",
 		"socketcluster-client": "14.3.1",
 		"socketcluster-server": "14.6.0",
 		"validator": "10.11.0"
